@@ -1,0 +1,19 @@
+# Icono de LWoW Launcher (obra propia, sin marcas de Blizzard)
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#23272c"/>
+      <stop offset="1" stop-color="#121417"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c6e83c"/>
+      <stop offset="1" stop-color="#8fb510"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" stroke="#4c545c" stroke-width="3"/>
+  <path d="M64 96c-14 0-25-11-25-25V56h12v15c0 8 5 13 13 13s13-5 13-13V56h12v15c0 14-11 25-25 25z" fill="url(#lime)"/>
+  <path d="M34 44c4-4 8-6 8-6M86 38c4 0 8 2 8 2M46 32c6-6 12-8 12-8" stroke="#e8ecdf" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.85"/>
+  <circle cx="40" cy="52" r="6" fill="url(#lime)"/>
+  <circle cx="88" cy="46" r="6" fill="url(#lime)"/>
+  <path d="M42 112h44" stroke="#8fb510" stroke-width="5" stroke-linecap="round"/>
+</svg>
